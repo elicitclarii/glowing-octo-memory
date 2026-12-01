@@ -18,5 +18,6 @@ Working from Lab 4 files
             this.row = y;
         }
     }
+- DANNY!! - movement logic is already pretty close to how it was implemented in lab 2 so I did not modify it the way the constraints were telling us to
 - 
   
